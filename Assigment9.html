@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .form-container {
+            background-color: #800000; /* Dark Red Background */
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 5px;
+        }
+        h2 {
+            text-align: center;
+            color: #a27aff; /* Purple/Violet title link color */
+            text-decoration: underline;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 8px;
+            vertical-align: top;
+            font-size: 14px;
+        }
+        td:first-child {
+            width: 25%;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], textarea, select {
+            width: 250px;
+            background-color: #444;
+            border: 1px solid #666;
+            color: #fff;
+            padding: 4px;
+        }
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+        .hint {
+            font-size: 12px;
+            margin-left: 10px;
+        }
+        .buttons {
+            text-align: center;
+            padding-top: 20px;
+        }
+        input[type="submit"], input[type="reset"] {
+            background-color: #666;
+            color: white;
+            border: 1px solid #fff;
+            padding: 5px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover, input[type="reset"]:hover {
+            background-color: #444;
+        }
+        .checkbox-group, .radio-group {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Student Registration Form</h2>
+    
+    <form>
+        <table>
+            <!-- First Name -->
+            <tr>
+                <td>First Name</td>
+                <td>
+                    <input type="text" maxlength="50">
+                    <span class="hint">(Max 50 Characters Allowed)</span>
+                </td>
+            </tr>
+            
+            <!-- Last Name -->
+            <tr>
+                <td>Last Name</td>
+                <td>
+                    <input type="text" maxlength="50">
+                    <span class="hint">(Max 50 Characters Allowed)</span>
+                </td>
+            </tr>
+            
+            <!-- Email -->
+            <tr>
+                <td>Email</td>
+                <td><input type="email"></td>
+            </tr>
+            
+            <!-- Mobile No -->
+            <tr>
+                <td>Mobile no</td>
+                <td>
+                    <input type="text" maxlength="10">
+                    <span class="hint">(10 Digit Allowed)</span>
+                </td>
+            </tr>
+            
+            <!-- Gender -->
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender" id="male" value="male"> <label for="male">male</label>
+                    <input type="radio" name="gender" id="female" value="female"> <label for="female">Female</label>
+                </td>
+            </tr>
+            
+            <!-- Date of Birth -->
+            <tr>
+                <td>Date Of Birth(DOB)</td>
+                <td>
+                    <select>
+                        <option value="">Select Day</option>
+                        <!-- Days dynamically added if needed, or static simple dropdown -->
+                    </select>
+                …<option value="">Select Day</option>
+                        <!-- Days dynamically added if needed, or static simple dropdown -->
+                    </select>
+                </td>
+            </tr>
+            
+            <!-- Address -->
+            <tr>
+                <td>Address</td>
+                <td><textarea></textarea></td>
+            </tr>
+            
+            <!-- City -->
+            <tr>
+                <td>City</td>
+                <td>
+                    <input type="text" maxlength="50">
+                    <span class="hint">(Max 50 Characters Allowed)</span>
+                </td>
+            </tr>
+            
+            <!-- Pin Code -->
+            <tr>
+                <td>Pin Code</td>
+                <td>
+                    <input type="text" maxlength="6">
+                    <span class="hint">(Max 6 digit Allowed)</span>
+                </td>
+            </tr>
+            
+            <!-- State -->
+            <tr>
+                <td>State</td>
+                <td>
+                    <input type="text" maxlength="50">
+                    <span class="hint">(Max 50 Characters Allowed)</span>
+                </td>
+            </tr>
+            
+            <!-- Country -->
+            <tr>
+                <td>country</td>
+                <td><input type="text" value="India"></td>
+            </tr>
+            
+            <!-- Hobbies -->
+            <tr>
+                <td>Hobbies</td>
+                <td>
+                    <input type="checkbox" id="drawing"> <label for="drawing">Drawing</label>
+                    <input type="checkbox" id="dancing"> <label for="dancing">Dancing</label>
+                    <input type="checkbox" id="sketching"> <label for="sketching">Sketching</label>
+                    <input type="checkbox" id="singing"> <label for="singing">Singing</label>
+                    <br>
+                    <input type="checkbox" id="other"> <label for="other">Other</label>
+                    <input type="text" style="width: 150px;">
+                    <span class="hint">Max 50 Character Allowed</span>
+                </td>
+            </tr>
+            
+            <!-- Qualifications -->
+            <tr>
+                <td>Qualifications</td>
+                <td>
+                    <input type="checkbox" id="high-school"> <label for="high-school">High School(10th)</label><br>
+                    <input type="checkbox" id="higher-school"> <label for="higher-school">Higher School(12th)</label><br>
+                    <input type="checkbox" id="graduation"> <label for="graduation">Graduation</label><br>
+                    <input type="checkbox" id="post-graduation"> <label for="post-graduation">Post-Graduation</label><br>
+                    <input type="checkbox" id="phd"> <label for="phd">phd</label>
+                </td>
+            </tr>
+            
+            <!-- Courses Applied For -->
+            <tr>
+                <td>Courses Applied For</td>
+                <td>
+                    <input type="checkbox" id="bca-comp"> <label for="bca-comp">BCA(Bachelor of Computer Applications)</label><br>
+                    <input type="checkbox" id="bca-comm"> <label for="bca-comm">BCA(Bachelor of Commerce)</label><br>
+                    <input type="checkbox" id="bsc"> <label for="bsc">B.Sc(Bachelor of Science)</label><br>
+                    <input type="checkbox" id="ba"> <label for="ba">BA(Bachelor of Arts)</label><br>
+                    <input type="checkbox" id="mca"> <label for="mca">MCA(Master of Computer Applications)</label><br>
+                    <input type="checkbox" id="mcom"> <label for="mcom">M.Com(Master of Commerce)</label><br>
+                    <input type="checkbox" id="msc"> <label for="msc">M.Sc(Master of Science)</label><br>
+                    <input type="checkbox" id="ma"> <label for="ma">MA(Master of Arts)</label>
+                </td>
+            </tr>
+        </table>
+        
+        <!-- Action Buttons -->
+        <div class="buttons">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

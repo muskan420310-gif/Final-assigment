@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Registration Form</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:450px;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    color:#333;
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+}
+
+td{
+    padding:10px;
+}
+
+input[type=text],
+input[type=password],
+input[type=date],
+textarea{
+    width:100%;
+    padding:8px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    resize:none;
+}
+
+.buttons{
+    text-align:center;
+}
+
+input[type=submit],
+input[type=reset]{
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    color:white;
+    cursor:pointer;
+    margin:5px;
+}
+
+input[type=submit]{
+    background:#28a745;
+}
+
+input[type=reset]{
+    background:#dc3545;
+}
+
+input[type=submit]:hover{
+    background:#218838;
+}
+
+input[type=reset]:hover{
+    background:#c82333;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>User Registration Form</h2>
+
+<form>
+
+<table>
+
+<tr>
+<td>First Name</td>
+<td><input type="text" placeholder="Enter Name"></td>
+</tr>
+
+<tr>
+<td>Password</td>
+<td><input type="password" placeholder="Enter Password"></td>
+</tr>
+
+<tr>
+<td>Gender</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</td>
+</tr>
+
+<tr>
+<td>Address</td>
+<td><textarea rows="4"></textarea></td>
+</tr>
+
+<tr>
+<td>Date of Birth</td>
+<td><input type="date"></td>
+</tr>
+
+<tr>
+<td>Select Games</td>
+<td>
+<input type="checkbox"> Hockey<br>
+<input type="checkbox"> Football<br>
+<input type="checkbox"> Cricket<br>
+<input type="checkbox"> Volleyball
+</td>
+</tr>
+
+<tr>
+<td>Marital Status</td>
+<td>
+<input type="radio" name="status"> Married
+<input type="radio" name="status"> Unmarried
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<input type="checkbox"> I accept the agreement.
+</td>
+</tr>
+
+<tr>
+<td colspan="2" class="buttons">
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</td>
+</tr>
+
+</table>
+
+</form>
+
+</div>
+
+</body>
+</html>
